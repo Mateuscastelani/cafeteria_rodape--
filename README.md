@@ -1,16 +1,39 @@
-# React + Vite
+Projeto Cafeteria ☕
+Um projeto front-end desenvolvido em React que simula o site institucional de uma cafeteria moderna. Os usuários podem navegar pelas páginas, conhecer o cardápio, saber mais sobre a empresa e entrar em contato.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+✨ Funcionalidades
+Páginas Institucionais: O site conta com as seções essenciais:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Home: Página inicial com destaques.
 
-## React Compiler
+Cardápio: Apresentação dos produtos.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Sobre: A história e os valores da cafeteria.
 
-## Expanding the ESLint configuration
+Contato: Informações de localização ou formulário.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Roteamento: Navegação fluida entre as páginas sem recarregar o site, utilizando react-router-dom.
+
+Componentização: O projeto é construído com componentes reutilizáveis, como Header (Cabeçalho) e Footer (Rodapé), para manter o código limpo e organizado.
+
+🚀 Tecnologias Utilizadas
+React: Biblioteca principal para a construção da interface de usuário.
+
+Vite: Ferramenta de build e servidor de desenvolvimento local (rápido!).
+
+React Router DOM: Para gerenciamento das rotas da aplicação (SPA).
+
+HTML5 & CSS3: Para estruturação e estilização das páginas.
+
+📂 Estrutura de Pastas
+O projeto está organizado da seguinte forma para facilitar a manutenção:
+
+/src
+├── /assets         # Imagens e outros arquivos estáticos
+├── /cabecalho      # Componente Header
+├── /paginas        # Componentes de página (Home, Menu, Sobre, Contato)
+├── /rodape         # Componente Footer (ou /rodape)
+├── App.jsx         # Componente principal com a definição das rotas
+├── main.jsx        # Ponto de entrada da aplicação React
+└── index.css       # Estilos globais
